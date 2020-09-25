@@ -12,8 +12,7 @@ This will/should help us to gain below.
 * Initial sellable product
 * Evaluation of patterns
 * Confidence in team members 
-* Real smile on there faces about there work
-
+* Real smiles on the faces
 
 
 
