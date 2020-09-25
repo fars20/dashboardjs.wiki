@@ -14,5 +14,8 @@ This will/should help us to gain below.
 * Confidence in team members 
 * Smiles
 
+### Existing tools
+https://www.sitespeed.io/
+https://treo.sh/
 
 
