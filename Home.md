@@ -6,10 +6,13 @@ This will be the framework/tool to create great observatory and controle dashboa
 # Initial Product
 
 ## Create a web page performance monitoring, analysis tool. 
-This will help us to gain below.
+This will/should help us to gain below.
 
 * Initial sellable product
-* The evaluation of patterns
+* Evaluation of patterns
+* Confidence in team members 
+* Real smile on there faces about there work
+
 
 
 
