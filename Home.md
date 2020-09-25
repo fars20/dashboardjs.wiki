@@ -2,7 +2,7 @@ Welcome to the Dashboard.js wiki!
 
 # Ultimate Goal
 ## Observatory and control for mission critical applications
-This will be the framework/tool to create great observatory and controle dashboards fo r business and mission critical applications for non real time data analysis and real time data streams.
+This will be the framework/tool to create great observatory and controle dashboards for business and mission critical applications for non real time data analysis and real time data streams.
 
 # Initial Product
 
