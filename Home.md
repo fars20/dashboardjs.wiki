@@ -9,7 +9,7 @@ This will be the framework/tool to create great observatory and controle dashboa
 ## Create a web page performance monitoring, analysis tool. 
 This will/should help us to gain below.
 
-* Initial sellable product
+* Initial usable product
 * Evaluation of patterns
 * Confidence in team members 
 * Smiles
