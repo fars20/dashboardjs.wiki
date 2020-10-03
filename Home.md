@@ -6,8 +6,11 @@ This will be the framework/tool to create great observatory and controle dashboa
 
 # Initial Product
 
+https://app.diagrams.net/#G1LCmygdbGuK0UJqNebrFj1WOwUkYgymto
+
 ## Create a web page performance monitoring, analysis tool. 
 This will/should help us to gain below.
+
 
 * Initial usable product
 * Evaluation of patterns
